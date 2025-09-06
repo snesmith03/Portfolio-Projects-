@@ -1,4 +1,4 @@
--- Exploratory Data Analysis (Guided Project)
+-- Exploratory Data Analysis 
 SELECT * 
 FROM layoffs_duplicate2;
 
